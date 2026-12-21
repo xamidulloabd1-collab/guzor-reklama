@@ -40,6 +40,7 @@ export function CinematicHero({ locale }: { locale: string }) {
   const [vh, setVh] = useState(0);
 
   useEffect(() => {
+    if (typeof window === "undefined") return;
     const update = () => setVh(window.innerHeight);
     update();
     window.addEventListener("resize", update);
@@ -48,6 +49,8 @@ export function CinematicHero({ locale }: { locale: string }) {
 
   useEffect(() => {
     if (!containerRef.current || !vh) return;
+    if (typeof window === "undefined") return;
+
     const totalScroll = vh * CHAPTERS.length;
 
     const ctx = gsap.context(() => {

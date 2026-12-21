@@ -1,7 +1,7 @@
 "use client";
 
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { Html } from "@react-three/drei";
+import { useTexture } from "@react-three/drei";
 import { Suspense, useRef } from "react";
 import * as THREE from "three";
 import { useTheme } from "@/components/theme/ThemeProvider";
@@ -43,7 +43,7 @@ function CameraRig({ progress }: { progress: number }) {
   return null;
 }
 
-/* ─── SVG rasmli 3D panel (Html orqali) ─── */
+/* ─── Rasmli 3D panel ─── */
 function ImagePanel({
   image,
   position,
@@ -53,36 +53,18 @@ function ImagePanel({
   position: [number, number, number];
   rotation?: [number, number, number];
 }) {
+  const texture = useTexture(image);
+
   return (
     <group position={position} rotation={rotation}>
-      {/* Frame */}
       <mesh castShadow>
         <boxGeometry args={[3.5, 2.6, 0.12]} />
         <meshStandardMaterial color="#151515" metalness={0.8} roughness={0.25} />
       </mesh>
-      {/* SVG rasm Html orqali */}
-      <Html
-        transform
-        occlude
-        distanceFactor={6}
-        position={[0, 0, 0.07]}
-        style={{
-          width: "330px",
-          height: "240px",
-          pointerEvents: "none",
-        }}
-      >
-        <img
-          src={image}
-          alt=""
-          style={{
-            width: "100%",
-            height: "100%",
-            objectFit: "cover",
-            borderRadius: "4px",
-          }}
-        />
-      </Html>
+      <mesh position={[0, 0, 0.08]}>
+        <planeGeometry args={[3.3, 2.4]} />
+        <meshStandardMaterial map={texture} roughness={0.6} metalness={0.1} />
+      </mesh>
     </group>
   );
 }
