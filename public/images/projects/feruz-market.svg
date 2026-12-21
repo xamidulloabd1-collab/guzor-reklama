@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0A0A0A"/>
+  <rect x="60" y="200" width="680" height="180" fill="#DC2626" rx="8"/>
+  <text x="400" y="290" font-family="system-ui" font-size="48" font-weight="900" fill="#FFFFFF" text-anchor="middle">FERUZ MARKET</text>
+  <text x="400" y="340" font-family="system-ui" font-size="24" font-weight="700" fill="#FCD34D" text-anchor="middle">24/7 XUSH KELIBSIZ!</text>
+  <text x="400" y="500" font-family="monospace" font-size="18" fill="#A1A1AA" text-anchor="middle">VITRINA • BOSMA • LED</text>
+</svg>

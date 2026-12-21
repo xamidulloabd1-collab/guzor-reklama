@@ -1,0 +1,39 @@
+{
+  "nav": {
+    "services": "Xizmatlar",
+    "portfolio": "Ishlarimiz",
+    "calculator": "Kalkulyator",
+    "configurator": "3D Konstruktor",
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "login": "Kirish",
+    "register": "Ro'yxatdan o'tish",
+    "dashboard": "Kabinet",
+    "start": "Loyihani boshlash"
+  },
+  "hero": {
+    "headline": "REKLAMA — BU SHUNCHAKI YOZUV EMAS. BU SIZNING BRENDIGINGIZNING YUZIDIR.",
+    "sub": "Tashqi reklama, katta formatli bosma va brending yechimlari — ishlab chiqarishdan o'rnatishgacha.",
+    "ctaPrimary": "LOYIHANI BOSHLASH",
+    "ctaSecondary": "ISHLARIMIZNI KO'RISH"
+  },
+  "calculator": {
+    "title": "Narx kalkulyatori",
+    "width": "Kenglik",
+    "height": "Balandlik",
+    "quantity": "Miqdor",
+    "installation": "O'rnatish",
+    "design": "Dizayn xizmati",
+    "estimate": "Taxminiy narx",
+    "calculate": "Hisoblash",
+    "disclaimer": "Bu hisob-kitob taxminiy. Yakuniy narx buyurtma tasdiqlangandan keyin belgilanadi."
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "submit": "Yuborish",
+    "cancel": "Bekor qilish",
+    "save": "Saqlash",
+    "delete": "O'chirish",
+    "uzs": "so'm"
+  }
+}
